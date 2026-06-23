@@ -1,4 +1,4 @@
-Projeto Final — PDV com Impressora Elgin (Java + JNA)
+Sistema de Integração PDV - Java
 
 #Sobre o Projeto
 
