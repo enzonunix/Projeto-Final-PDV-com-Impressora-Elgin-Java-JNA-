@@ -132,4 +132,5 @@ Projeto desenvolvido para fins acadêmicos.
 
 ## Autores
 
-Projeto produzido como entrega de atividade prática envolvendo integração entre Java e periféricos utilizando DLL nativa da Elgin. Feito por Enzo Nunes Andrade e Giovanna Dias Ferreira
+Projeto produzido como entrega de atividade prática envolvendo integração entre Java e periféricos utilizando DLL nativa da Elgin. Feito por Enzo Nunes Andrade.
+
